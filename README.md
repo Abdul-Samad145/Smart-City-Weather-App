@@ -1,12 +1,29 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🌤 Smart City Weather App
 
-## Expanding the ESLint configuration
+A modern React-based weather application that provides  weather updates with a beautiful and responsive user interface.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+ ✨ Features:
+ 
+->  🔍 Search weather by city name  
+-> 🌡 Displays temperature in °C  
+->  ☁ Shows weather condition (Sunny, Cloudy, Snowy, Windy, Clear)  
+->  💨 Wind speed and 💧 Humidity details  
+-> 🖼 Dynamic weather icons that change based on condition  
+-> 🎨 Stylish gradient background, glassmorphism cards, and smooth animations  
+->  📱 Fully responsive (desktop + mobile)
+
+
+
+ 🛠 Tech Stack: 
+ 
+-> ⚛️ React –>  frontend framework  
+-> 🎨 CSS –> for styling & animations  
+> 🌍 WeatherAPI.com –> for fetching real-time weather data  
+
+Picture : 
+
+<img width="1883" height="913" alt="Screenshot 2025-09-06 211210" src="https://github.com/user-attachments/assets/5dd89252-395a-4441-8365-0dcabf107588" />
