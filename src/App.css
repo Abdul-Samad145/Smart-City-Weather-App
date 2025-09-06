@@ -1,0 +1,132 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  background: linear-gradient(135deg, #a8b0c0, #11141a);
+  padding: 30px 15px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #fff;
+}
+
+.title {
+  font-size: 2.4rem;
+  font-weight: 700;
+  margin-bottom: 25px;
+  text-align: center;
+  color: #ffffff;
+  text-shadow: 0 0 15px rgba(0, 200, 255, 0.6);
+}
+
+.input {
+  display: flex;
+  gap: 42px;
+  margin-bottom: 83px;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 100%;
+}
+
+.city-input {
+  padding: 12px 15px;
+  border: none;
+  border-radius: 10px;
+  font-size: 20px;
+  width: 220px;
+  outline: none;
+  background: rgba(120, 149, 246, 0.15);
+  color: white;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3) inset;
+}
+
+.city-input::placeholder {
+  color: #ddd;
+}
+
+.btn {
+  padding: 12px 20px;
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  border: none;
+  border-radius: 10px;
+  font-size: 22px;
+  font-weight: bold;
+  cursor: pointer;
+  color: white;
+  transition: 0.3s ease;
+  box-shadow: 0 5px 15px rgba(0, 114, 255, 0.5);
+}
+
+.btn:hover {
+  background: linear-gradient(135deg, #0072ff, #00c6ff);
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 114, 255, 0.7);
+}
+
+.result {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 25px 20px;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  animation: fadeIn 0.6s ease-in-out;
+  height: 350px;
+}
+
+.result h3 {
+  font-size: 32px;
+  margin-bottom: 12px;
+  font-weight: 600;
+  color: #00e5ff;
+  text-shadow: 0 0 8px rgba(0, 229, 255, 0.5);
+}
+
+.result p {
+  font-size: 20px;
+  margin: 8px 0;
+  color: #eee;
+}
+
+.weathericon {
+  width: 230px;
+  height: 110px;
+  object-fit: cover;
+  margin: 15px auto;
+  display: block;
+  border-radius: 15px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
